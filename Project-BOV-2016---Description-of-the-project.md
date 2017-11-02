@@ -48,17 +48,17 @@ TTS 소프트웨어의 경우 출시된 후 성능 업데이트가 이루어지�
 ### <프로젝트 결과물을 실제로 볼 수 있습니까?>
 
 ```
-(시연 동영상) 어플리케이션 시연
+(시연 동영상) 어플리케이션 시연 [Youtube link]
 ```
 [![](http://img.youtube.com/vi/T2qjcdP_IJU/0.jpg)](http://www.youtube.com/watch?v=T2qjcdP_IJU "App1")
 
 ```
-(시연 동영상) 카메라 작동 콘솔 화면
+(시연 동영상) 카메라 작동 콘솔 화면 [Youtube link]
 ```
 [![](http://img.youtube.com/vi/mcu8z8UR54o/0.jpg)](http://www.youtube.com/watch?v=mcu8z8UR54o "Cam1")
 
 ```
-(시연 동영상) 점자블럭 인식 시연
+(시연 동영상) 점자블럭 인식 시연 [Youtube link]
 ```
 [![](http://img.youtube.com/vi/yCbRhS-M3N8/0.jpg)](http://www.youtube.com/watch?v=yCbRhS-M3N8 "Cam2")
 
