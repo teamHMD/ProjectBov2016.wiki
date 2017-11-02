@@ -107,8 +107,9 @@ TTS 소프트웨어의 경우 출시된 후 성능 업데이트가 이루어지�
 ![image](https://user-images.githubusercontent.com/28957644/32310730-dd722ed8-bfd7-11e7-90a3-6bd70b150d8f.png)
 
 ```
-웨어러블 디바이스의 소스 코드는 다음 페이지에서 볼 수 있습니다.
+웨어러블 디바이스의 소스 코드는 [다음 페이지](https://github.com/teamHMD/ProjectBov2016_Wearable_Devices)에서 볼 수 있습니다.
 
+https://github.com/teamHMD/ProjectBov2016_Wearable_Devices
 ```
 
 ### <안드로이드 어플리케이션은 어떤 기능을 수행합니까?>
@@ -121,7 +122,7 @@ TTS 소프트웨어의 경우 출시된 후 성능 업데이트가 이루어지�
 시각장애인이 음성으로 명령을 전달할 수 있도록 VTT(Voice To Text)를 적용했습니다. 랜드마크를 음성으로 검색할 수 있도록 구현했습니다. 시각장애인분들이 스마트폰의 화면을 볼 수 없어도 인터페이스의 위치를 기억하고 능숙하게 스마트폰 앱을 사용하는 것에 착안하여, 직관적인 GUI와 레이아웃 배치를 적용했습니다.
 
 ```
-BOV 안드로이드 어플리케이션의 소스 코드는 다음 페이지에서 볼 수 있습니다.
+BOV 안드로이드 어플리케이션의 소스 코드는 [다음 페이지](https://github.com/teamHMD/ProjectBov2016)에서 볼 수 있습니다.
 
 https://github.com/teamHMD/ProjectBov2016
 ```
